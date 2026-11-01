@@ -435,7 +435,7 @@ const metadataLenghtsByIsoCode = {
     general: [],
     mobile: [8],
     fixedLine: [7],
-    voip: [8],
+    voip: [],
     tollFree: [10],
     premiumRate: [7],
     sharedCost: [],
